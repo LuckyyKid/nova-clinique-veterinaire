@@ -1,0 +1,93 @@
+{
+ "note": "Contenu réel. Sources : novacliniqueveterinaire.ca (accueil, services, culture, à propos, renouvellement, fiches d'équipe), MonRendezVousVeto (liste des animaux, horaires, recommandations), maVitrineVeterinaire (livraison). Rien d'inventé.",
+
+ "especes": [
+  {"id": "chien", "bouton": "Chien", "pour": "votre chien", "detail": "Chiens", "en_ligne": "Chien",
+   "points": ["Dentisterie : détartrage aux ultrasons, radiographie dentaire numérique et extraction dentaire.",
+              "Chirurgie : stérilisation et chirurgies curatives, avec une bonne gestion de la douleur.",
+              "Boutique : une gamme de nourriture exclusive pour les chiens et les chats."]},
+  {"id": "chat", "bouton": "Chat", "pour": "votre chat", "detail": "Chats", "en_ligne": "Chat",
+   "points": ["Dentisterie : détartrage aux ultrasons, radiographie dentaire numérique et extraction dentaire.",
+              "Chirurgie : stérilisation et chirurgies curatives, avec une bonne gestion de la douleur.",
+              "Boutique : une gamme de nourriture exclusive pour les chiens et les chats."]},
+  {"id": "lapin", "bouton": "Lapin", "pour": "votre lapin", "detail": "Lapins", "en_ligne": "Lapin",
+   "points": ["Dentisterie : une grande expertise des troubles dentaires des lapins, avec un plan de traitement adapté, comme une taille des dents régulière.",
+              "Des vétérinaires passionnées des petits mammifères de compagnie : Anne-Marie Lapointe, Audrey Coeuret et Marie-Pier Lévesque.",
+              "Boutique : des aliments spécialisés pour les animaux exotiques."]},
+  {"id": "furet", "bouton": "Furet", "pour": "votre furet", "detail": "Furets", "en_ligne": "Furet",
+   "points": ["Des vétérinaires passionnées des petits mammifères de compagnie : Anne-Marie Lapointe, Audrey Coeuret et Marie-Pier Lévesque.",
+              "Boutique : des aliments spécialisés pour les animaux exotiques."]},
+  {"id": "chinchilla", "bouton": "Chinchilla", "pour": "votre chinchilla", "detail": "Chinchillas", "en_ligne": "Chinchilla",
+   "points": ["Dentisterie : une grande expertise des troubles dentaires des rongeurs, avec un plan de traitement adapté, comme une taille des dents régulière.",
+              "Des vétérinaires passionnées des petits mammifères de compagnie : Anne-Marie Lapointe, Audrey Coeuret et Marie-Pier Lévesque.",
+              "Boutique : des aliments spécialisés pour les animaux exotiques."]},
+  {"id": "cochon-inde", "bouton": "Cochon d'Inde", "pour": "votre cochon d'Inde", "detail": "Cochons d'Inde", "en_ligne": "Cochon d'Inde",
+   "points": ["Dentisterie : une grande expertise des troubles dentaires des rongeurs, avec un plan de traitement adapté, comme une taille des dents régulière.",
+              "Des vétérinaires passionnées des petits mammifères de compagnie : Anne-Marie Lapointe, Audrey Coeuret et Marie-Pier Lévesque.",
+              "Boutique : des aliments spécialisés pour les animaux exotiques."]},
+  {"id": "rongeur", "bouton": "Petit rongeur", "pour": "votre petit rongeur", "detail": "Petits rongeurs : hamsters, gerbilles, rats, souris, octodons", "en_ligne": "Hamster, Gerbille, Rat, Souris ou Octodon",
+   "points": ["Dentisterie : une grande expertise des troubles dentaires des rongeurs, avec un plan de traitement adapté, comme une taille des dents régulière.",
+              "Des vétérinaires passionnées des petits mammifères de compagnie : Anne-Marie Lapointe, Audrey Coeuret et Marie-Pier Lévesque.",
+              "Boutique : des aliments spécialisés pour les animaux exotiques."]},
+  {"id": "oiseau", "bouton": "Oiseau", "pour": "votre oiseau", "detail": "Oiseaux", "en_ligne": "Oiseau",
+   "points": ["Audrey Coeuret a développé une grande expertise des soins des oiseaux de compagnie.",
+              "Catherine Dubé a fait une maîtrise sur l'anémie chez les oiseaux de proie et un internat spécialisé en médecine zoologique.",
+              "Boutique : des aliments spécialisés pour les animaux exotiques."]},
+  {"id": "reptile", "bouton": "Reptile", "pour": "votre reptile", "detail": "Reptiles : lézards, serpents, tortues", "en_ligne": "Lézard, Serpent ou Tortue",
+   "points": ["Catherine Dubé pratique la médecine et la chirurgie des patients exotiques de toutes sortes, après un internat spécialisé en médecine zoologique.",
+              "Boutique : des aliments spécialisés pour les animaux exotiques."]},
+  {"id": "herisson", "bouton": "Hérisson", "pour": "votre hérisson", "detail": "Hérissons", "en_ligne": "",
+   "points": ["Des vétérinaires passionnées des petits mammifères de compagnie : Anne-Marie Lapointe, Audrey Coeuret et Marie-Pier Lévesque.",
+              "Boutique : des aliments spécialisés pour les animaux exotiques."]},
+  {"id": "phalanger", "bouton": "Phalanger volant", "pour": "votre phalanger volant", "detail": "Phalangers volants", "en_ligne": "Sugar glider",
+   "points": ["Des vétérinaires passionnées des petits mammifères de compagnie : Anne-Marie Lapointe, Audrey Coeuret et Marie-Pier Lévesque.",
+              "Boutique : des aliments spécialisés pour les animaux exotiques."]},
+  {"id": "cochon-miniature", "bouton": "Cochon miniature", "pour": "votre cochon miniature", "detail": "Cochons miniatures", "en_ligne": "Cochon miniature",
+   "points": ["Catherine Dubé pratique la médecine et la chirurgie des patients exotiques de toutes sortes.",
+              "Boutique : des aliments spécialisés pour les animaux exotiques."]},
+  {"id": "amphibien-poisson", "bouton": "Amphibien ou poisson", "pour": "votre amphibien ou votre poisson", "detail": "Amphibiens et poissons", "en_ligne": "",
+   "points": ["Catherine Dubé pratique la médecine et la chirurgie des patients exotiques de toutes sortes, après un internat spécialisé en médecine zoologique."]}
+ ],
+
+ "services": [
+  {"id": "consultation", "titre": "Consultation vétérinaire", "pour": "Toutes les espèces soignées",
+   "texte": "L'une de nos dévouées vétérinaires sera très heureuse de devenir le médecin de famille de votre animal.",
+   "items": ["Examen annuel et vaccination", "Évaluation et diagnostic des problèmes de santé", "Plan de traitement et suivi des problèmes médicaux chroniques", "Suivi des besoins particuliers des patients âgés", "Urgences reçues pendant les heures d'ouverture"]},
+  {"id": "consultation-technique", "titre": "Consultation technique", "pour": "Toutes les espèces soignées",
+   "texte": "Notre équipe de techniciennes et techniciens en santé animale est là pour vous aider.",
+   "items": ["Prélèvement sanguin", "Suivi médical", "Démonstration et aide aux traitements", "Conseils nutritionnels", "Pose de micropuce", "Taille de griffes", "Conseils en comportement"]},
+  {"id": "diagnostic", "titre": "Service diagnostic", "pour": "Toutes les espèces soignées",
+   "texte": "Notre laboratoire permet un diagnostic simple et rapide d'une multitude de conditions médicales.",
+   "items": ["Radiographie numérique", "Laboratoire d'analyse sanguine sur place", "Tests diagnostiques rapides", "Microscopie", "Analyse et culture d'urine, analyse de selles", "Cytologie et biopsie", "Collaboration avec de nombreux laboratoires externes"]},
+  {"id": "chirurgie", "titre": "Chirurgie", "pour": "Chiens, chats et patients exotiques",
+   "texte": "De la stérilisation aux chirurgies curatives, votre protégé est soigné avec tendresse, dans un environnement sécuritaire et méticuleusement aseptisé. Une bonne gestion de la douleur fait partie de nos priorités.",
+   "items": ["Stérilisation", "Correction d'hernie ombilicale", "Retrait de calculs dans la vessie", "Déblocage urinaire", "Chirurgies digestives", "Excision de masses"]},
+  {"id": "pharmacie", "titre": "Pharmacie", "pour": "Toutes les espèces soignées",
+   "texte": "La grande majorité des traitements dont votre animal a besoin se trouve sur place, dans notre pharmacie.",
+   "items": ["Médicaments sur place", "Renouvellement de prescription en ligne ou par téléphone", "Traitement des demandes en 24 à 48 h ouvrables"]},
+  {"id": "boutique", "titre": "Boutique", "pour": "Chiens, chats et animaux exotiques",
+   "texte": "Une gamme de nourriture exclusive pour les chiens et les chats, une grande variété d'aliments spécialisés pour les animaux exotiques, des produits de soins et quelques gâteries pour féliciter votre animal de sa visite.",
+   "items": ["Commande en ligne, 24 heures sur 24", "Livraison à domicile, gratuite dès 150 $ avant taxes", "Conseils de l'équipe à la clinique"]}
+ ],
+
+ "dentisterie": {
+  "titre": "Dentisterie",
+  "pour": "Chiens et chats ; lapins et rongeurs",
+  "texte": "La maladie parodontale est une condition douloureuse et fréquente chez nos animaux domestiques : détartrage aux ultrasons, radiographie dentaire numérique et extraction dentaire, selon la situation de votre animal.",
+  "nac": "Nos vétérinaires ont aussi une grande expertise des troubles dentaires des lapins et des rongeurs domestiques. Elles élaborent un plan de traitement propre à votre animal, comme une taille des dents régulière."
+ },
+
+ "avis": [
+  {"texte": "Excellente clinique qui fait du bien. On y retrouve toute l'empathie qu'on recherche quand notre animal souffre. Mon petit chinchilla se porte à merveille grâce à eux :)", "auteur": "Mylène.D, avec Pokemon", "date": "juin 2024"},
+  {"texte": "De toutes les expériences vétérinaires que j'ai eu avec mes animaux, celle-ci est clairement la meilleure! Mes deux furets et mon hérisson ont leur dossier chez Nova et je ne pourrais recommander mieux !", "auteur": "Tanya, avec ses furets", "date": "janvier 2024"},
+  {"texte": "Le personnel a été au petits soins avec ma belle chienne Labrador. Je recommande sans hésiter.", "auteur": "Sandra.L, avec Noisette", "date": "juin 2024"},
+  {"texte": "Excellent service. Clinique très belle et chaleureuse. Personnel à l'écoute. Très contente d'avoir pu trouver une clinique qui correspond à mes attentes.", "auteur": "Laure, avec Lardon", "date": "décembre 2023"}
+ ],
+
+ "valeurs": ["Bien-être", "Convivialité", "Qualité", "Audace", "Diversité", "Entraide"],
+
+ "horaires": [
+  ["Lundi", "8 h à 18 h"], ["Mardi", "8 h à 19 h 30"], ["Mercredi", "8 h à 18 h"], ["Jeudi", "8 h à 19 h 30"],
+  ["Vendredi", "8 h à 18 h"], ["Samedi", "8 h à 13 h"], ["Dimanche", "Fermé"]
+ ]
+}

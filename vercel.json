@@ -1,0 +1,16 @@
+{
+  "redirects": [
+    { "source": "/services", "destination": "/#services", "permanent": true },
+    { "source": "/culture", "destination": "/#equipe", "permanent": true },
+    { "source": "/apropos", "destination": "/#a-propos", "permanent": true },
+    { "source": "/renouvellement", "destination": "/#renouvellement", "permanent": true },
+    { "source": "/tpost/:fiche", "destination": "/#equipe", "permanent": true }
+  ],
+  "headers": [
+    { "source": "/assets/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=2592000" }] },
+    { "source": "/(.*)", "headers": [
+      { "key": "X-Content-Type-Options", "value": "nosniff" },
+      { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
+    ] }
+  ]
+}

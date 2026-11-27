@@ -1,0 +1,556 @@
+{
+ "photos": {
+  "hero-catherine-pogona": {
+   "480": [
+    480,
+    320
+   ],
+   "960": [
+    960,
+    640
+   ],
+   "1600": [
+    1600,
+    1067
+   ]
+  },
+  "fondatrices-foret": {
+   "480": [
+    480,
+    640
+   ],
+   "960": [
+    768,
+    1024
+   ],
+   "1600": [
+    768,
+    1024
+   ]
+  },
+  "hall-enseigne": {
+   "480": [
+    480,
+    272
+   ],
+   "960": [
+    960,
+    544
+   ],
+   "1600": [
+    1600,
+    907
+   ]
+  },
+  "accueil-comptoir": {
+   "480": [
+    480,
+    320
+   ],
+   "960": [
+    960,
+    640
+   ],
+   "1600": [
+    1600,
+    1067
+   ]
+  },
+  "equipe-table": {
+   "480": [
+    480,
+    435
+   ],
+   "960": [
+    960,
+    869
+   ],
+   "1600": [
+    1228,
+    1112
+   ]
+  },
+  "consultation-salle": {
+   "480": [
+    480,
+    320
+   ],
+   "960": [
+    960,
+    640
+   ],
+   "1600": [
+    1600,
+    1067
+   ]
+  },
+  "consultation-examen": {
+   "480": [
+    480,
+    720
+   ],
+   "960": [
+    960,
+    1440
+   ],
+   "1600": [
+    1600,
+    2400
+   ]
+  },
+  "diagnostic-microscope": {
+   "480": [
+    480,
+    720
+   ],
+   "960": [
+    960,
+    1440
+   ],
+   "1600": [
+    1600,
+    2400
+   ]
+  },
+  "pogona": {
+   "480": [
+    480,
+    320
+   ],
+   "960": [
+    960,
+    640
+   ],
+   "1600": [
+    1600,
+    1067
+   ]
+  },
+  "boutique": {
+   "480": [
+    480,
+    457
+   ],
+   "960": [
+    960,
+    913
+   ],
+   "1600": [
+    1600,
+    1522
+   ]
+  },
+  "salle-attente": {
+   "480": [
+    480,
+    360
+   ],
+   "960": [
+    960,
+    720
+   ],
+   "1600": [
+    1600,
+    1200
+   ]
+  },
+  "equipe-groupe": {
+   "480": [
+    480,
+    360
+   ],
+   "960": [
+    960,
+    720
+   ],
+   "1600": [
+    1600,
+    1200
+   ]
+  },
+  "dentisterie-lapin": {
+   "480": [
+    480,
+    709
+   ],
+   "960": [
+    960,
+    1417
+   ],
+   "1600": [
+    1553,
+    2293
+   ]
+  }
+ },
+ "equipe": [
+  {
+   "nom": "Julie Roy",
+   "role": "Vétérinaire",
+   "slug": "julie-roy",
+   "bio": "",
+   "tailles": {
+    "480": [
+     480,
+     573
+    ],
+    "960": [
+     960,
+     1145
+    ]
+   }
+  },
+  {
+   "nom": "Anne-Julie Hachez",
+   "role": "Technicienne en santé animale",
+   "slug": "anne-julie-hachez",
+   "bio": "",
+   "tailles": {
+    "480": [
+     480,
+     755
+    ],
+    "960": [
+     960,
+     1511
+    ]
+   }
+  },
+  {
+   "nom": "Gabrielle Chénier",
+   "role": "Technicienne en santé animale",
+   "slug": "gabrielle-chenier",
+   "bio": "",
+   "tailles": {
+    "480": [
+     480,
+     604
+    ],
+    "960": [
+     960,
+     1208
+    ]
+   }
+  },
+  {
+   "nom": "Amanda Belleau",
+   "role": "Responsable des soins animaliers",
+   "slug": "amanda-belleau",
+   "bio": "",
+   "tailles": {
+    "480": [
+     480,
+     563
+    ],
+    "960": [
+     960,
+     1125
+    ]
+   }
+  },
+  {
+   "nom": "Roxanne Panaroni",
+   "role": "Technicienne en santé animale",
+   "slug": "roxanne-panaroni",
+   "bio": "",
+   "tailles": {
+    "480": [
+     480,
+     612
+    ],
+    "960": [
+     960,
+     1223
+    ]
+   }
+  },
+  {
+   "nom": "Ariane Niquet",
+   "role": "Responsable des soins animaliers",
+   "slug": "ariane-niquet",
+   "bio": "",
+   "tailles": {
+    "480": [
+     480,
+     526
+    ],
+    "960": [
+     960,
+     1052
+    ]
+   }
+  },
+  {
+   "nom": "Geneviève Laberge",
+   "role": "Aide-Technicienne",
+   "slug": "genevieve-laberge",
+   "bio": "",
+   "tailles": {
+    "480": [
+     480,
+     472
+    ],
+    "960": [
+     960,
+     944
+    ]
+   }
+  },
+  {
+   "nom": "Laurie Brassard",
+   "role": "Technicienne en santé animale",
+   "slug": "laurie-brassard",
+   "bio": "",
+   "tailles": {
+    "480": [
+     480,
+     631
+    ],
+    "960": [
+     960,
+     1261
+    ]
+   }
+  },
+  {
+   "nom": "Lilianne Rondeau",
+   "role": "Technicienne en santé animale",
+   "slug": "lilianne-rondeau",
+   "bio": "",
+   "tailles": {
+    "480": [
+     480,
+     320
+    ],
+    "960": [
+     960,
+     640
+    ]
+   }
+  },
+  {
+   "nom": "Andréanne Roy",
+   "role": "Technicienne en santé animale",
+   "slug": "andreanne-roy",
+   "bio": "",
+   "tailles": {
+    "480": [
+     480,
+     320
+    ],
+    "960": [
+     960,
+     640
+    ]
+   }
+  },
+  {
+   "nom": "Gabrielle Roberge",
+   "role": "Coordonnatrice comptable, responsable de l'accueil et des soins animaliers",
+   "slug": "gabrielle-roberge",
+   "bio": "",
+   "tailles": {
+    "480": [
+     480,
+     529
+    ],
+    "960": [
+     935,
+     1031
+    ]
+   }
+  },
+  {
+   "nom": "Jessica Richard",
+   "role": "Technicienne en santé animale et responsable de l'accueil",
+   "slug": "jessica-richard",
+   "bio": "",
+   "tailles": {
+    "480": [
+     480,
+     459
+    ],
+    "960": [
+     960,
+     918
+    ]
+   }
+  },
+  {
+   "nom": "Laura Fradette",
+   "role": "Technicienne en santé animale",
+   "slug": "laura-fradette",
+   "bio": "",
+   "tailles": {
+    "480": [
+     480,
+     320
+    ],
+    "960": [
+     960,
+     640
+    ]
+   }
+  },
+  {
+   "nom": "Danielle Castilloux",
+   "role": "Technicienne en santé animale",
+   "slug": "danielle-castilloux",
+   "bio": "",
+   "tailles": {
+    "480": [
+     480,
+     320
+    ],
+    "960": [
+     960,
+     640
+    ]
+   }
+  },
+  {
+   "nom": "Anne-Marie Lapointe",
+   "role": "Vétérinaire propriétaire",
+   "slug": "anne-marie-lapointe",
+   "bio": "Anne-Marie pratique la médecine ainsi que la chirurgie canine et féline depuis l’obtention de son doctorat en médecine vétérinaire en 2013 (Université de Montréal). Depuis quelques années, elle a aussi eu un coup de foudre pour la médecine des petits mammifères de compagnie ainsi que pour la dentisterie.\n\nDe nature très efficace, Anne-Marie a la capacité d’aider une collègue, de donner un conseil à un client et de faire le lunch de ses enfants en même temps!",
+   "tailles": {
+    "480": [
+     480,
+     720
+    ],
+    "960": [
+     960,
+     1440
+    ]
+   }
+  },
+  {
+   "nom": "Audrey Coeuret",
+   "role": "Vétérinaire propriétaire",
+   "slug": "audrey-coeuret",
+   "bio": "Audrey a obtenu son doctorat en médecine vétérinaire de l’Université de Montréal en 2014. Elle pratique depuis la médecine canine et féline en plus des animaux exotiques. Au fil des années, Audrey a su développer une grande expertise dans les soins des petits mammifères et oiseaux de compagnie.\n\nGrâce à ses talents d’horticultrice, les nombreuses plantes de la clinique sont également aux petits soins. Autre fait intéressant, malgré sa petite taille, Audrey parcours l’ensemble de la clinique à une vitesse impressionnante!",
+   "tailles": {
+    "480": [
+     480,
+     720
+    ],
+    "960": [
+     960,
+     1440
+    ]
+   }
+  },
+  {
+   "nom": "Catherine Dubé",
+   "role": "Vétérinaire propriétaire",
+   "slug": "catherine-dube",
+   "bio": "Suite à son doctorat en médecine vétérinaire (Université de Montréal), Catherine a poursuivi son perfectionnement par la réalisation d’une maîtrise portant sur l’anémie chez les oiseaux de proie ainsi qu’un internat spécialisé en médecine zoologique. Elle pratique depuis 2010 la médecine et la chirurgie des patients exotiques de toutes sortes en plus des chats et des chiens.\n\nGrâce à sa petite touche d’humour, Catherine sait créer une atmosphère conviviale et rassurante autant pour ses patients que pour ses clients. Ne soyez pas surpris si elle vous accueille en chantant!",
+   "tailles": {
+    "480": [
+     480,
+     320
+    ],
+    "960": [
+     960,
+     640
+    ]
+   }
+  },
+  {
+   "nom": "Marie-Pier Lévesque",
+   "role": "Vétérinaire propriétaire",
+   "slug": "marie-pier-levesque",
+   "bio": "Dès l’obtention de son doctorat en médecine vétérinaire à l’Université de Montréal en 2014, Marie-Pier pratique la médecine et la chirurgie des chiens et des chats. Grâce à son calme naturel et sa grande dextérité, elle a su perfectionner avec succès l’art de la chirurgie. Depuis plus de 4 ans, elle traite également avec enthousiasme les petits mammifères de compagnie.\n\nMalgré ses allergies, Marie-Pier ne peut cesser d’aimer et de cajoler toutes les petites bêtes poilues. Elle les trouve troooop mignons!",
+   "tailles": {
+    "480": [
+     480,
+     720
+    ],
+    "960": [
+     960,
+     1440
+    ]
+   }
+  },
+  {
+   "nom": "Myriam Charest",
+   "role": "Vétérinaire",
+   "slug": "myriam-charest",
+   "bio": "",
+   "tailles": {
+    "480": [
+     480,
+     320
+    ],
+    "960": [
+     960,
+     640
+    ]
+   }
+  },
+  {
+   "nom": "Amélie Royer",
+   "role": "Technicienne en santé animale",
+   "slug": "amelie-royer",
+   "bio": "",
+   "tailles": {
+    "480": [
+     480,
+     559
+    ],
+    "960": [
+     960,
+     1118
+    ]
+   }
+  },
+  {
+   "nom": "Emilie Bienvenu",
+   "role": "Technicienne en santé animale",
+   "slug": "emilie-bienvenu",
+   "bio": "",
+   "tailles": {
+    "480": [
+     480,
+     709
+    ],
+    "960": [
+     960,
+     1417
+    ]
+   }
+  },
+  {
+   "nom": "Alexandre Young-Bourret",
+   "role": "Technicien en santé animale",
+   "slug": "alexandre-young-bourret",
+   "bio": "",
+   "tailles": {
+    "480": [
+     480,
+     457
+    ],
+    "960": [
+     960,
+     913
+    ]
+   }
+  },
+  {
+   "nom": "Roxane Laroche",
+   "role": "Technicienne en santé animale",
+   "slug": "roxane-laroche",
+   "bio": "",
+   "tailles": {
+    "480": [
+     480,
+     720
+    ],
+    "960": [
+     960,
+     1440
+    ]
+   }
+  }
+ ]
+}
